@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="en-AU"><head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; font-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="airt-id" content="holiday-boredom-bingo">
+<meta name="airt-version" content="1.0">
+<title>Summer holiday boredom-buster bingo (general guide only)</title>
+<style>
+@page{size:297mm 210mm;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#fff}
+body{font-family:"Barlow",sans-serif;color:#1c2633;font-size:8.6pt;line-height:1.22;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+h1,.kick,.pg,.ch,.letters,.sq.free .sqt,.sf b,.won span{font-family:"Exo 2",sans-serif}
+.page{width:297mm;height:210mm;padding:9mm 10mm 14mm;position:relative;overflow:hidden;page-break-after:always;background:#fbf8f1}
+.page:last-child{page-break-after:auto}
+header{display:flex;gap:4mm;margin-bottom:4mm;align-items:stretch}
+.stripe{width:2.4mm;border-radius:1mm;background:linear-gradient(#1f3a5f 0 25%,#3f7a3a 25% 50%,#22766f 50% 75%,#b8572a 75%)}
+.kick{font-size:6.8pt;letter-spacing:.06em;text-transform:uppercase;color:#5c6672;font-weight:600}
+h1{font-size:20pt;line-height:1.1;font-weight:800;margin:.6mm 0;color:var(--h)}
+.lede{font-size:9.2pt;color:#3a4552}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4.5mm;height:160mm}
+.stack{display:flex;flex-direction:column;gap:4mm;min-height:0}
+.two{display:grid;grid-template-columns:148mm minmax(0,1fr);gap:6mm;height:160mm}
+.side{display:flex;flex-direction:column;gap:3.4mm;min-height:0}
+.card{background:#fff;border:.3mm solid #d9d6cc;border-top:1.8mm solid var(--c);border-radius:2mm;padding:3mm 3.6mm;display:flex;flex-direction:column;overflow:hidden;min-height:0}
+.side .card{flex:0 0 auto}.side .card.safe{flex:1 1 auto}
+.ch{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1.2mm}.ch b{font-size:13pt;color:var(--c);font-weight:800}
+.intro{font-size:10pt;color:#3a4552;margin-bottom:1.6mm;line-height:1.3}.intro.sm{font-size:8.6pt;margin-top:2mm;margin-bottom:0}
+.gridwrap{display:flex;flex-direction:column;gap:1.4mm}
+.letters{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1.6mm;height:9mm}
+.letters span{background:var(--c);color:#fff;border-radius:1.6mm;font-size:17pt;font-weight:800;display:flex;align-items:center;justify-content:center}
+.grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));grid-template-rows:repeat(5,27.6mm);gap:1.6mm}
+.sq{position:relative;background:#fff;border:.45mm solid var(--c);border-radius:1.8mm;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:1.6mm 1.8mm;overflow:hidden}
+.sqt{font-size:11pt;font-weight:600;line-height:1.15;color:#1c2633}
+.sq.free{background:var(--c)}.sq.free .sqt{color:#fff;font-size:17pt;font-weight:800}.sq.free .fs{color:#fff;font-size:7pt;margin-top:.6mm}
+.sq.blank{background:#fff}
+.star{position:absolute;top:.6mm;right:1.2mm;font-size:9pt;color:#b8572a;line-height:1}
+.key .star,.key{position:static}.key{font-size:9pt;color:#3a4552;margin:.4mm 0 1.6mm;display:flex;gap:1.4mm;align-items:center}
+.won{display:flex;align-items:flex-end;gap:2mm;height:8mm;border-bottom:.3mm solid #b9b4a6;font-size:8.8pt;color:#3a4552}.won span{white-space:nowrap;padding-bottom:.6mm;font-weight:600}
+.tally-h{font-size:8.6pt;font-weight:600;color:#3a4552;margin:1mm 0 1mm}.tally{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:1.2mm;margin-bottom:2mm}.tally i{height:6mm;border:.35mm solid var(--c);border-radius:.8mm;background:#fff}
+.nt{margin-top:auto;font-size:8.6pt;color:#2c3541;background:var(--p);border-radius:1.4mm;padding:1.8mm 2.2mm}
+.nt.big{font-size:8.8pt}
+.steps{margin:0 0 3mm 4.6mm;font-size:10pt;line-height:1.3}.steps li{margin-bottom:1.6mm}
+.mini{display:grid;grid-template-columns:repeat(5,10mm);grid-auto-rows:10mm;gap:1.4mm;margin:2mm 0 0 0}
+.ms{border:.35mm solid var(--c);border-radius:.8mm;background:#fff}.ms.hit{background:var(--p);border-color:#b8572a}.ms.mf{background:var(--c)}
+.cl{list-style:none;font-size:9.4pt}.cl li{display:flex;gap:1.6mm;align-items:baseline;margin-bottom:1.6mm;line-height:1.25;display:block}
+.sw{display:inline-block;width:3mm;height:3mm;border-radius:.6mm;margin-right:1.2mm}
+.par p{font-size:9.4pt;line-height:1.3;margin-bottom:1.6mm}
+.dots{margin-left:4.4mm;font-size:9.8pt;line-height:1.3}.dots li{margin-bottom:.8mm}
+.sf{display:flex;flex-direction:column;gap:.8mm;padding:2.4mm 0;border-bottom:.2mm solid #ece9e1;font-size:9.8pt}.sf b{font-size:10.6pt;color:var(--c)}
+.foot{position:absolute;left:10mm;right:10mm;bottom:5mm;display:flex;justify-content:space-between;gap:4mm;font-size:6.8pt;color:#5c6672;border-top:.25mm solid #d9d6cc;padding-top:1.4mm}
+.foot .pg{font-weight:700;color:#1f3a5f}
+</style></head><body>
+<section class="page" data-kind="cover">
+<header><div class="stripe"></div>
+<div class="htext"><div class="kick">Summer holiday boredom-buster bingo &middot; screen-free fun for kids</div>
+<h1 style="--h:#1f3a5f">Summer holiday boredom-buster bingo</h1><p class="lede">Screen-free bingo cards for the summer holidays. Do the squares, get five in a row, call out BINGO!</p></div>
+</header>
+<div class="cols"><div class="card " data-sec="howto" style="--c:#1f3a5f;--p:#e6ecf3"><div class="ch"><b>How to play</b></div>
+<ol class="steps"><li>Pick a card. Do any square on it, in any order.</li>
+<li>Colour it in or cross it off when it is done.</li>
+<li>Five in a row wins: across, down or corner to corner.</li>
+<li>The FREE square in the middle counts for everyone.</li>
+<li>Fill the whole card for a full house.</li>
+<li>Make your own card on page 6.</li>
+</ol>
+<div class="mini"><div class="ms"></div>
+<div class="ms"></div>
+<div class="ms"></div>
+<div class="ms"></div>
+<div class="ms"></div>
+<div class="ms"></div>
+<div class="ms"></div>
+<div class="ms"></div>
+<div class="ms"></div>
+<div class="ms"></div>
+<div class="ms hit"></div>
+<div class="ms hit"></div>
+<div class="ms hit mf"></div>
+<div class="ms hit"></div>
+<div class="ms hit"></div>
+<div class="ms"></div>
+<div class="ms"></div>
+<div class="ms"></div>
+<div class="ms"></div>
+<div class="ms"></div>
+<div class="ms"></div>
+<div class="ms"></div>
+<div class="ms"></div>
+<div class="ms"></div>
+<div class="ms"></div>
+</div>
+<p class="intro sm">Five in a row across the middle, with the FREE square: BINGO!</p></div>
+<div class="stack"><div class="card " data-sec="cards" style="--c:#22766f;--p:#dff0ee"><div class="ch"><b>The cards</b></div>
+<ul class="cl"><li><span class="sw" style="background:#1f3a5f"></span><b>Indoor card</b> (page 2): Fun inside the house, with things you already have.</li>
+<li><span class="sw" style="background:#3f7a3a"></span><b>Outdoor card</b> (page 3): Get outside: the backyard, the park or the beach.</li>
+<li><span class="sw" style="background:#22766f"></span><b>Rainy-day card</b> (page 4): Stuck inside on a wet or very hot day? Try these.</li>
+<li><span class="sw" style="background:#b8572a"></span><b>Helping-at-home card</b> (page 5): Little jobs that help the whole family.</li>
+<li><span class="sw" style="background:#a87a12"></span><b>My own ideas card</b> (page 6): blank squares for your own.</li>
+</ul>
+</div>
+<div class="card " data-sec="parents" style="--c:#a87a12;--p:#f5eed8"><div class="ch"><b>A note for parents</b></div>
+<div class="par"><p>Screen-free ideas for the summer holidays, using what you already have at home. Most squares are free.</p><p>Let your child choose the squares. Skip any that don&#x27;t suit your child, your home or the weather.</p><p>Little ones may need help reading the squares. You know your child best.</p><p>Print a fresh copy each week, or pop a card in a plastic sleeve and use a whiteboard marker.</p></div>
+</div>
+</div>
+<div class="card safe" data-sec="safety" style="--c:#6d3f6b;--p:#efe4ee"><div class="ch"><b>Safety notes</b></div>
+<div class="sf"><b>Grown-up nearby</b><span>Grown-up nearby for water and cooking. Squares with a star need a grown-up close by.</span></div>
+<div class="sf"><b>Water</b><span>Watch children in and around water at all times, even a paddling pool, a bath or a bucket.</span></div>
+<div class="sf"><b>Sun</b><span>Hat, sunscreen, shade and a water bottle for outdoor play. Slip, slop, slap, seek and slide.</span></div>
+<div class="sf"><b>Wheels</b><span>Helmet on for bikes and scooters.</span></div>
+<div class="sf"><b>Stay close</b><span>Stay where a grown-up can see you, and ask before you go out the gate.</span></div>
+<div class="nt big"><b>General guide only.</b> These are simple reminders, not a full safety guide. You know your child and your home best.</div>
+</div>
+</div>
+<div class="foot"><span><b>General guide only.</b> Grown-up nearby for water and cooking. Print at 100% on A4 landscape.</span><span>AiRT Official &middot; Summer holiday boredom-buster bingo &middot; v1.0 &middot; github.com/airt-gallery</span><span class="pg">PAGE 1 OF 6</span></div>
+</section>
+<section class="page" data-kind="indoor">
+<header><div class="stripe"></div>
+<div class="htext"><div class="kick">Summer holiday boredom-buster bingo &middot; screen-free fun for kids</div>
+<h1 style="--h:#1f3a5f">Indoor card</h1><p class="lede">Fun inside the house, with things you already have.</p></div>
+</header>
+<div class="two" style="--c:#1f3a5f;--p:#e6ecf3"><div class="gridwrap" data-sec="grid-indoor"><div class="letters"><span>B</span><span>I</span><span>N</span><span>G</span><span>O</span></div>
+<div class="grid"><div class="sq" data-k="indoor" data-star="0"><span class="sqt">Build a blanket fort</span></div>
+<div class="sq" data-k="indoor" data-star="0"><span class="sqt">Draw a map of your house</span></div>
+<div class="sq" data-k="indoor" data-star="0"><span class="sqt">Make up a dance</span></div>
+<div class="sq" data-k="indoor" data-star="0"><span class="sqt">Read a book to a toy</span></div>
+<div class="sq" data-k="indoor" data-star="0"><span class="sqt">Do a jigsaw puzzle</span></div>
+<div class="sq" data-k="indoor" data-star="0"><span class="sqt">Build the tallest block tower</span></div>
+<div class="sq" data-k="indoor" data-star="0"><span class="sqt">Play a board game</span></div>
+<div class="sq" data-k="indoor" data-star="0"><span class="sqt">Make a paper plane</span></div>
+<div class="sq" data-k="indoor" data-star="0"><span class="sqt">Write a letter to a grandparent</span></div>
+<div class="sq" data-k="indoor" data-star="0"><span class="sqt">Do 20 star jumps</span></div>
+<div class="sq" data-k="indoor" data-star="0"><span class="sqt">Learn a card trick</span></div>
+<div class="sq" data-k="indoor" data-star="0"><span class="sqt">Make a cardboard box car</span></div>
+<div class="sq free" data-k="free"><span class="sqt">FREE</span><span class="fs">counts for everyone</span></div>
+<div class="sq" data-k="indoor" data-star="0"><span class="sqt">Draw yourself as a superhero</span></div>
+<div class="sq" data-k="indoor" data-star="0"><span class="sqt">Play hide and seek</span></div>
+<div class="sq" data-k="indoor" data-star="0"><span class="sqt">Put on a puppet show</span></div>
+<div class="sq" data-k="indoor" data-star="0"><span class="sqt">Learn a new word</span></div>
+<div class="sq" data-k="indoor" data-star="0"><span class="sqt">Make a sock puppet</span></div>
+<div class="sq" data-k="indoor" data-star="0"><span class="sqt">Play I spy</span></div>
+<div class="sq" data-k="indoor" data-star="0"><span class="sqt">Tidy your toy box</span></div>
+<div class="sq" data-k="indoor" data-star="0"><span class="sqt">Make up a song</span></div>
+<div class="sq" data-k="indoor" data-star="0"><span class="sqt">Hold a yoga pose for 1 minute</span></div>
+<div class="sq" data-k="indoor" data-star="0"><span class="sqt">Fold a paper fortune teller</span></div>
+<div class="sq" data-k="indoor" data-star="0"><span class="sqt">Play shops</span></div>
+<div class="sq" data-k="indoor" data-star="0"><span class="sqt">Sort your pencils by colour</span></div>
+</div>
+</div>
+<div class="side"><div class="card " data-sec="win" style="--c:#1f3a5f;--p:#e6ecf3"><div class="ch"><b>How to win</b></div>
+<p class="intro">Five in a row: across, down or corner to corner. The FREE square counts. Fill every square for a full house.</p><div class="won"><span>BINGO! Five in a row on</span><i></i></div>
+<div class="won"><span>Full house on</span><i></i></div>
+</div>
+<div class="card " data-sec="tip" style="--c:#a87a12;--p:#f5eed8"><div class="ch"><b>Tip for grown-ups</b></div>
+<p class="intro">Keep a box of scrap paper, tape and old boxes handy. Most of these squares need nothing else.</p></div>
+<div class="card safe" data-sec="safe" style="--c:#6d3f6b;--p:#efe4ee"><div class="ch"><b>Stay safe</b></div>
+<p class="intro">Keep scissors and small parts away from little ones.</p><p class="intro">Grown-up nearby for water and cooking.</p><div class="key"><span class="star">&#9733;</span> = grown-up nearby</div>
+<div class="tally-h">Squares done (colour one each time)</div>
+<div class="tally"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div class="nt"><b>General guide only.</b> Skip any square that doesn't suit your child or your home.</div>
+</div>
+</div>
+</div>
+<div class="foot"><span><b>General guide only.</b> Grown-up nearby for water and cooking. Print at 100% on A4 landscape.</span><span>AiRT Official &middot; Summer holiday boredom-buster bingo &middot; v1.0 &middot; github.com/airt-gallery</span><span class="pg">PAGE 2 OF 6</span></div>
+</section>
+<section class="page" data-kind="outdoor">
+<header><div class="stripe"></div>
+<div class="htext"><div class="kick">Summer holiday boredom-buster bingo &middot; screen-free fun for kids</div>
+<h1 style="--h:#3f7a3a">Outdoor card</h1><p class="lede">Get outside: the backyard, the park or the beach.</p></div>
+</header>
+<div class="two" style="--c:#3f7a3a;--p:#e4efe1"><div class="gridwrap" data-sec="grid-outdoor"><div class="letters"><span>B</span><span>I</span><span>N</span><span>G</span><span>O</span></div>
+<div class="grid"><div class="sq" data-k="outdoor" data-star="0"><span class="sqt">Go on a bug hunt</span></div>
+<div class="sq" data-k="outdoor" data-star="0"><span class="sqt">Collect 5 different leaves</span></div>
+<div class="sq" data-k="outdoor" data-star="0"><span class="sqt">Draw with chalk</span></div>
+<div class="sq" data-k="outdoor" data-star="0"><span class="sqt">Find a shape in the clouds</span></div>
+<div class="sq" data-k="outdoor" data-star="0"><span class="sqt">Play backyard cricket</span></div>
+<div class="sq" data-k="outdoor" data-star="0"><span class="sqt">Run an obstacle course</span></div>
+<div class="sq" data-k="outdoor" data-star="0"><span class="sqt">Make a mud pie</span></div>
+<div class="sq" data-k="outdoor" data-star="0"><span class="sqt">Skip with a rope</span></div>
+<div class="sq" data-k="outdoor" data-star="0"><span class="sqt">Blow bubbles</span></div>
+<div class="sq" data-k="outdoor" data-star="0"><span class="sqt">Ride a bike or scooter (helmet on)</span></div>
+<div class="sq" data-k="outdoor" data-star="0"><span class="sqt">Make a nature collage</span></div>
+<div class="sq" data-k="outdoor" data-star="0"><span class="sqt">Spot 3 kinds of birds</span></div>
+<div class="sq free" data-k="free"><span class="sqt">FREE</span><span class="fs">counts for everyone</span></div>
+<div class="sq" data-k="outdoor" data-star="0"><span class="sqt">Play hopscotch</span></div>
+<div class="sq" data-k="outdoor" data-star="0"><span class="sqt">Kick a ball 20 times</span></div>
+<div class="sq" data-k="outdoor" data-star="0"><span class="sqt">Have a picnic</span></div>
+<div class="sq" data-k="outdoor" data-star="0"><span class="sqt">Find something round</span></div>
+<div class="sq" data-k="outdoor" data-star="0"><span class="sqt">Plant a seed</span></div>
+<div class="sq" data-k="outdoor" data-star="1"><span class="sqt">Run under the sprinkler</span><span class="star" aria-label="grown-up nearby">&#9733;</span></div>
+<div class="sq" data-k="outdoor" data-star="0"><span class="sqt">Visit a playground</span></div>
+<div class="sq" data-k="outdoor" data-star="0"><span class="sqt">Build a stick house for a bug</span></div>
+<div class="sq" data-k="outdoor" data-star="0"><span class="sqt">Play tag</span></div>
+<div class="sq" data-k="outdoor" data-star="0"><span class="sqt">Watch the sunset</span></div>
+<div class="sq" data-k="outdoor" data-star="0"><span class="sqt">Look for the first star</span></div>
+<div class="sq" data-k="outdoor" data-star="0"><span class="sqt">Throw and catch 10 times</span></div>
+</div>
+</div>
+<div class="side"><div class="card " data-sec="win" style="--c:#3f7a3a;--p:#e4efe1"><div class="ch"><b>How to win</b></div>
+<p class="intro">Five in a row: across, down or corner to corner. The FREE square counts. Fill every square for a full house.</p><div class="won"><span>BINGO! Five in a row on</span><i></i></div>
+<div class="won"><span>Full house on</span><i></i></div>
+</div>
+<div class="card " data-sec="tip" style="--c:#a87a12;--p:#f5eed8"><div class="ch"><b>Tip for grown-ups</b></div>
+<p class="intro">Play outside early in the morning or later in the afternoon, when it is cooler.</p></div>
+<div class="card safe" data-sec="safe" style="--c:#6d3f6b;--p:#efe4ee"><div class="ch"><b>Stay safe</b></div>
+<p class="intro">Hat, sunscreen and a water bottle for every outdoor square. Slip, slop, slap, seek and slide when the UV is 3 or above.</p><p class="intro">Grown-up nearby for water and cooking.</p><div class="key"><span class="star">&#9733;</span> = grown-up nearby</div>
+<div class="tally-h">Squares done (colour one each time)</div>
+<div class="tally"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div class="nt"><b>General guide only.</b> Skip any square that doesn't suit your child or your home.</div>
+</div>
+</div>
+</div>
+<div class="foot"><span><b>General guide only.</b> Grown-up nearby for water and cooking. Print at 100% on A4 landscape.</span><span>AiRT Official &middot; Summer holiday boredom-buster bingo &middot; v1.0 &middot; github.com/airt-gallery</span><span class="pg">PAGE 3 OF 6</span></div>
+</section>
+<section class="page" data-kind="rainy">
+<header><div class="stripe"></div>
+<div class="htext"><div class="kick">Summer holiday boredom-buster bingo &middot; screen-free fun for kids</div>
+<h1 style="--h:#22766f">Rainy-day card</h1><p class="lede">Stuck inside on a wet or very hot day? Try these.</p></div>
+</header>
+<div class="two" style="--c:#22766f;--p:#dff0ee"><div class="gridwrap" data-sec="grid-rainy"><div class="letters"><span>B</span><span>I</span><span>N</span><span>G</span><span>O</span></div>
+<div class="grid"><div class="sq" data-k="rainy" data-star="0"><span class="sqt">Race raindrops down a window</span></div>
+<div class="sq" data-k="rainy" data-star="1"><span class="sqt">Bake with a grown-up</span><span class="star" aria-label="grown-up nearby">&#9733;</span></div>
+<div class="sq" data-k="rainy" data-star="0"><span class="sqt">Paint a picture</span></div>
+<div class="sq" data-k="rainy" data-star="0"><span class="sqt">Play charades</span></div>
+<div class="sq" data-k="rainy" data-star="0"><span class="sqt">Build a marble run from tubes</span></div>
+<div class="sq" data-k="rainy" data-star="0"><span class="sqt">Have an indoor picnic</span></div>
+<div class="sq" data-k="rainy" data-star="0"><span class="sqt">Do an indoor treasure hunt</span></div>
+<div class="sq" data-k="rainy" data-star="1"><span class="sqt">Make playdough</span><span class="star" aria-label="grown-up nearby">&#9733;</span></div>
+<div class="sq" data-k="rainy" data-star="0"><span class="sqt">Write a short story</span></div>
+<div class="sq" data-k="rainy" data-star="0"><span class="sqt">Draw a comic strip</span></div>
+<div class="sq" data-k="rainy" data-star="0"><span class="sqt">Play Simon says</span></div>
+<div class="sq" data-k="rainy" data-star="0"><span class="sqt">Make a paper crown</span></div>
+<div class="sq free" data-k="free"><span class="sqt">FREE</span><span class="fs">counts for everyone</span></div>
+<div class="sq" data-k="rainy" data-star="0"><span class="sqt">Have a dance party</span></div>
+<div class="sq" data-k="rainy" data-star="1"><span class="sqt">Float or sink test in a tub</span><span class="star" aria-label="grown-up nearby">&#9733;</span></div>
+<div class="sq" data-k="rainy" data-star="0"><span class="sqt">Play dominoes</span></div>
+<div class="sq" data-k="rainy" data-star="0"><span class="sqt">Make a friendship bracelet</span></div>
+<div class="sq" data-k="rainy" data-star="0"><span class="sqt">Play the floor is lava</span></div>
+<div class="sq" data-k="rainy" data-star="0"><span class="sqt">Look through a family photo album</span></div>
+<div class="sq" data-k="rainy" data-star="0"><span class="sqt">Draw your dream cubby house</span></div>
+<div class="sq" data-k="rainy" data-star="0"><span class="sqt">Play musical statues</span></div>
+<div class="sq" data-k="rainy" data-star="0"><span class="sqt">Make a thank-you card</span></div>
+<div class="sq" data-k="rainy" data-star="0"><span class="sqt">Listen to the rain for 1 minute</span></div>
+<div class="sq" data-k="rainy" data-star="0"><span class="sqt">Build a cushion castle</span></div>
+<div class="sq" data-k="rainy" data-star="0"><span class="sqt">Spot a rainbow after the rain</span></div>
+</div>
+</div>
+<div class="side"><div class="card " data-sec="win" style="--c:#22766f;--p:#dff0ee"><div class="ch"><b>How to win</b></div>
+<p class="intro">Five in a row: across, down or corner to corner. The FREE square counts. Fill every square for a full house.</p><div class="won"><span>BINGO! Five in a row on</span><i></i></div>
+<div class="won"><span>Full house on</span><i></i></div>
+</div>
+<div class="card " data-sec="tip" style="--c:#a87a12;--p:#f5eed8"><div class="ch"><b>Tip for grown-ups</b></div>
+<p class="intro">On very hot days, this card works well in the middle of the day too.</p></div>
+<div class="card safe" data-sec="safe" style="--c:#6d3f6b;--p:#efe4ee"><div class="ch"><b>Stay safe</b></div>
+<p class="intro">Even a small tub of water needs watching, and the oven is a grown-up job.</p><p class="intro">Grown-up nearby for water and cooking.</p><div class="key"><span class="star">&#9733;</span> = grown-up nearby</div>
+<div class="tally-h">Squares done (colour one each time)</div>
+<div class="tally"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div class="nt"><b>General guide only.</b> Skip any square that doesn't suit your child or your home.</div>
+</div>
+</div>
+</div>
+<div class="foot"><span><b>General guide only.</b> Grown-up nearby for water and cooking. Print at 100% on A4 landscape.</span><span>AiRT Official &middot; Summer holiday boredom-buster bingo &middot; v1.0 &middot; github.com/airt-gallery</span><span class="pg">PAGE 4 OF 6</span></div>
+</section>
+<section class="page" data-kind="help">
+<header><div class="stripe"></div>
+<div class="htext"><div class="kick">Summer holiday boredom-buster bingo &middot; screen-free fun for kids</div>
+<h1 style="--h:#b8572a">Helping-at-home card</h1><p class="lede">Little jobs that help the whole family.</p></div>
+</header>
+<div class="two" style="--c:#b8572a;--p:#f6e7dc"><div class="gridwrap" data-sec="grid-help"><div class="letters"><span>B</span><span>I</span><span>N</span><span>G</span><span>O</span></div>
+<div class="grid"><div class="sq" data-k="help" data-star="0"><span class="sqt">Make your bed</span></div>
+<div class="sq" data-k="help" data-star="0"><span class="sqt">Set the table</span></div>
+<div class="sq" data-k="help" data-star="0"><span class="sqt">Help hang out the washing</span></div>
+<div class="sq" data-k="help" data-star="0"><span class="sqt">Pair the socks</span></div>
+<div class="sq" data-k="help" data-star="0"><span class="sqt">Water the pot plants</span></div>
+<div class="sq" data-k="help" data-star="1"><span class="sqt">Help wash the car</span><span class="star" aria-label="grown-up nearby">&#9733;</span></div>
+<div class="sq" data-k="help" data-star="0"><span class="sqt">Sort the recycling</span></div>
+<div class="sq" data-k="help" data-star="0"><span class="sqt">Put away your clothes</span></div>
+<div class="sq" data-k="help" data-star="0"><span class="sqt">Wipe the table</span></div>
+<div class="sq" data-k="help" data-star="1"><span class="sqt">Help make lunch</span><span class="star" aria-label="grown-up nearby">&#9733;</span></div>
+<div class="sq" data-k="help" data-star="0"><span class="sqt">Sweep the path</span></div>
+<div class="sq" data-k="help" data-star="0"><span class="sqt">Dust a shelf</span></div>
+<div class="sq free" data-k="free"><span class="sqt">FREE</span><span class="fs">counts for everyone</span></div>
+<div class="sq" data-k="help" data-star="0"><span class="sqt">Help unpack the shopping</span></div>
+<div class="sq" data-k="help" data-star="0"><span class="sqt">Pick up toys before dinner</span></div>
+<div class="sq" data-k="help" data-star="0"><span class="sqt">Help plan a meal</span></div>
+<div class="sq" data-k="help" data-star="0"><span class="sqt">Fold the towels</span></div>
+<div class="sq" data-k="help" data-star="1"><span class="sqt">Help with the washing up</span><span class="star" aria-label="grown-up nearby">&#9733;</span></div>
+<div class="sq" data-k="help" data-star="0"><span class="sqt">Line up your shoes</span></div>
+<div class="sq" data-k="help" data-star="0"><span class="sqt">Help in the garden</span></div>
+<div class="sq" data-k="help" data-star="0"><span class="sqt">Empty a small bin</span></div>
+<div class="sq" data-k="help" data-star="0"><span class="sqt">Feed the pet (with a grown-up)</span></div>
+<div class="sq" data-k="help" data-star="0"><span class="sqt">Read to a younger child</span></div>
+<div class="sq" data-k="help" data-star="0"><span class="sqt">Clean your bike or scooter</span></div>
+<div class="sq" data-k="help" data-star="0"><span class="sqt">Say thank you to the cook</span></div>
+</div>
+</div>
+<div class="side"><div class="card " data-sec="win" style="--c:#b8572a;--p:#f6e7dc"><div class="ch"><b>How to win</b></div>
+<p class="intro">Five in a row: across, down or corner to corner. The FREE square counts. Fill every square for a full house.</p><div class="won"><span>BINGO! Five in a row on</span><i></i></div>
+<div class="won"><span>Full house on</span><i></i></div>
+</div>
+<div class="card " data-sec="tip" style="--c:#a87a12;--p:#f5eed8"><div class="ch"><b>Tip for grown-ups</b></div>
+<p class="intro">Show how to do a job once, then let them have a go. Done is better than perfect.</p></div>
+<div class="card safe" data-sec="safe" style="--c:#6d3f6b;--p:#efe4ee"><div class="ch"><b>Stay safe</b></div>
+<p class="intro">Hot things, sharp knives and cleaning products are for grown-ups only.</p><p class="intro">Grown-up nearby for water and cooking.</p><div class="key"><span class="star">&#9733;</span> = grown-up nearby</div>
+<div class="tally-h">Squares done (colour one each time)</div>
+<div class="tally"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div class="nt"><b>General guide only.</b> Skip any square that doesn't suit your child or your home.</div>
+</div>
+</div>
+</div>
+<div class="foot"><span><b>General guide only.</b> Grown-up nearby for water and cooking. Print at 100% on A4 landscape.</span><span>AiRT Official &middot; Summer holiday boredom-buster bingo &middot; v1.0 &middot; github.com/airt-gallery</span><span class="pg">PAGE 5 OF 6</span></div>
+</section>
+<section class="page" data-kind="own">
+<header><div class="stripe"></div>
+<div class="htext"><div class="kick">Summer holiday boredom-buster bingo &middot; screen-free fun for kids</div>
+<h1 style="--h:#a87a12">My own ideas card</h1><p class="lede">Write your own boredom busters in the blank squares, then play it like the others.</p></div>
+</header>
+<div class="two" style="--c:#a87a12;--p:#f5eed8"><div class="gridwrap" data-sec="grid-own"><div class="letters"><span>B</span><span>I</span><span>N</span><span>G</span><span>O</span></div>
+<div class="grid"><div class="sq blank" data-k="blank"></div>
+<div class="sq blank" data-k="blank"></div>
+<div class="sq blank" data-k="blank"></div>
+<div class="sq blank" data-k="blank"></div>
+<div class="sq blank" data-k="blank"></div>
+<div class="sq blank" data-k="blank"></div>
+<div class="sq blank" data-k="blank"></div>
+<div class="sq blank" data-k="blank"></div>
+<div class="sq blank" data-k="blank"></div>
+<div class="sq blank" data-k="blank"></div>
+<div class="sq blank" data-k="blank"></div>
+<div class="sq blank" data-k="blank"></div>
+<div class="sq free" data-k="free"><span class="sqt">FREE</span><span class="fs">counts for everyone</span></div>
+<div class="sq blank" data-k="blank"></div>
+<div class="sq blank" data-k="blank"></div>
+<div class="sq blank" data-k="blank"></div>
+<div class="sq blank" data-k="blank"></div>
+<div class="sq blank" data-k="blank"></div>
+<div class="sq blank" data-k="blank"></div>
+<div class="sq blank" data-k="blank"></div>
+<div class="sq blank" data-k="blank"></div>
+<div class="sq blank" data-k="blank"></div>
+<div class="sq blank" data-k="blank"></div>
+<div class="sq blank" data-k="blank"></div>
+<div class="sq blank" data-k="blank"></div>
+</div>
+</div>
+<div class="side"><div class="card " data-sec="starters" style="--c:#a87a12;--p:#f5eed8"><div class="ch"><b>Idea starters</b></div>
+<p class="intro">Stuck for ideas? Think of:</p><ul class="dots"><li>Something new to learn</li>
+<li>Someone to help</li>
+<li>Somewhere to go</li>
+<li>Something to make</li>
+<li>A game to play</li>
+<li>A kind thing to do</li>
+</ul>
+</div>
+<div class="card " data-sec="prizes" style="--c:#22766f;--p:#dff0ee"><div class="ch"><b>Bingo prize ideas</b></div>
+<p class="intro">Small, simple rewards (optional):</p><ul class="dots"><li>Pick what&#x27;s for dinner</li>
+<li>Choose the next family movie</li>
+<li>A trip to the park</li>
+<li>Stay up 15 minutes later</li>
+<li>An ice block</li>
+<li>Choose a game to play together</li>
+</ul>
+</div>
+<div class="card safe" data-sec="safe" style="--c:#6d3f6b;--p:#efe4ee"><div class="ch"><b>Stay safe</b></div>
+<p class="intro">Draw a star in the corner of any square that needs a grown-up nearby, like water or cooking.</p><div class="won"><span>BINGO! Five in a row on</span><i></i></div>
+<div class="won"><span>Full house on</span><i></i></div>
+<div class="nt"><b>General guide only.</b></div>
+</div>
+</div>
+</div>
+<div class="foot"><span><b>General guide only.</b> Grown-up nearby for water and cooking. Print at 100% on A4 landscape.</span><span>AiRT Official &middot; Summer holiday boredom-buster bingo &middot; v1.0 &middot; github.com/airt-gallery</span><span class="pg">PAGE 6 OF 6</span></div>
+</section>
+
+<script>(function(){var MM=96/25.4,bad=[];
+function R(e,p){var a=e.getBoundingClientRect(),b=p.getBoundingClientRect();return{l:(a.left-b.left)/MM,r:(a.right-b.left)/MM,t:(a.top-b.top)/MM,b:(a.bottom-b.top)/MM};}
+document.querySelectorAll(".page").forEach(function(pg,i){var n=i+1;
+ var foot=pg.querySelector(".foot"),fr=R(foot,pg);
+ pg.querySelectorAll("*").forEach(function(e){if(e===foot||foot.contains(e))return;var r=R(e,pg);if(r.r-r.l<=0)return;
+  if(r.r>297-8+0.3||r.l<8-0.3)bad.push("page "+n+": off the side "+e.className+" "+e.textContent.slice(0,20));
+  if(r.b>fr.t-0.5)bad.push("page "+n+": into the footer "+e.tagName+"."+e.className+" "+e.textContent.slice(0,20));
+  if(e.scrollHeight>e.clientHeight+1&&getComputedStyle(e).overflow!=="visible"&&e.tagName!=="SECTION")bad.push("page "+n+": clipped "+e.className+" "+e.textContent.slice(0,20));
+  if(e.scrollWidth>e.clientWidth+1&&e.children.length===0&&e.clientWidth>0&&["SPAN","B","DIV","P","LI"].indexOf(e.tagName)>=0&&getComputedStyle(e).display!=="inline")bad.push("page "+n+": text wider than box "+e.tagName+"."+e.className+" "+e.textContent.slice(0,20));
+ });
+ var cs=[].slice.call(pg.querySelectorAll(".card,.gridwrap"));
+ for(var a=0;a<cs.length;a++)for(var b=a+1;b<cs.length;b++){var p=R(cs[a],pg),q=R(cs[b],pg);if(p.l<q.r-1&&q.l<p.r-1&&p.t<q.b-1&&q.t<p.b-1)bad.push("page "+n+": overlap "+cs[a].dataset.sec+" / "+cs[b].dataset.sec);}
+ pg.querySelectorAll(".card").forEach(function(c){var r=c.getBoundingClientRect(),l=c.lastElementChild.getBoundingClientRect();if(l.bottom>r.bottom-1)bad.push("page "+n+": card content too tall "+(c.dataset.sec||c.textContent.slice(0,15)));});
+ pg.querySelectorAll(".sq").forEach(function(s){var t=s.querySelector(".sqt");if(!t)return;var a=t.getBoundingClientRect(),b=s.getBoundingClientRect();if(a.top<b.top+1||a.bottom>b.bottom-1||a.left<b.left+1||a.right>b.right-1)bad.push("page "+n+": square text too big "+t.textContent.slice(0,25));
+  var st=s.querySelector(".star");if(st){var c=st.getBoundingClientRect();if(c.bottom>a.top+0.5&&c.left<a.right&&c.right>a.left)bad.push("page "+n+": star touches text "+t.textContent.slice(0,25));}});
+});
+window.SQ={};document.querySelectorAll(".sq").forEach(function(s){var k=s.dataset.k,t=s.querySelector(".sqt");(window.SQ[k]=window.SQ[k]||[]).push(t?(t.textContent+(s.dataset.star==="1"?" *":"")):"");});
+window.LAYOUT_PROBLEMS=bad;window.PAGE_COUNT=document.querySelectorAll(".page").length;})();</script>
+</body></html>
